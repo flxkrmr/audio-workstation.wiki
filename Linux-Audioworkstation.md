@@ -8,3 +8,11 @@
 
 * ``sudo apt install calf-plugins``
 * ``sudo apt install invada-studio-plugins-lv2``
+
+### IR Convolution Reverb
+* ``sudo apt install libsndfile-dev libsamplerate-dev libzita-convolver-dev libslv2-dev``
+* ``cd /tmp``
+* ``git clone git@github.com:Anchakor/ir.lv2.git``
+* ``cd ir.lv2``
+* ``make``
+* ``sudo make install``
