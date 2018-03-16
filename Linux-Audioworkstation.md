@@ -67,3 +67,4 @@ sudo make install
 ```bash
 sudo cp -r lsp-plugins.lv2/ /usr/lib/lv2/
 ```
+With this: https://github.com/x42/meters.lv2
