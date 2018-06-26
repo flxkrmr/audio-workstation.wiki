@@ -55,9 +55,9 @@ reboot
 
 ### IR Convolution Reverb
 ```bash
-sudo apt install libsndfile-dev libsamplerate-dev libzita-convolver-dev libslv2-dev
+sudo apt install build-essential git libgtk2.0-dev libsndfile1-dev libsamplerate-dev libzita-convolver-dev lv2-dev
 cd /tmp
-git clone git@github.com:Anchakor/ir.lv2.git
+git clone https://github.com/tomszilagyi/ir.lv2.git
 cd ir.lv2
 make
 sudo make install
@@ -65,6 +65,7 @@ sudo make install
 
 ### Manual LV2 Install (test this!)
 ```bash
-sudo cp -r lsp-plugins.lv2/ /usr/lib/lv2/
-```
+mkdir -p /usr/lib/lv2/ir.lv2
+cp ir.so ir_gui.so ir.ttl manifest.ttl /usr/lib/lv2/ir.lv2
+``
 With this: https://github.com/x42/meters.lv2
